@@ -1,0 +1,2 @@
+Holiday Deadline Adjustment:
+If a shipment is supposed to be delivered on a holiday, I assume the delivery deadline will be moved to the next working day because the hub will not be delivering on that holiday. This will help avoid marking shipments as late when the hub is closed.
