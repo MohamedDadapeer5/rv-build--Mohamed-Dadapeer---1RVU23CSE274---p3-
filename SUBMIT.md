@@ -18,7 +18,7 @@ I have a coding challenge for a campus hiring process at Shadowfax. I need you t
 
 # One thing the AI got wrong and how I caught it
 
-The first parser draft used pandas mixed-format date inference. I checked the SF4101 day-first value against the ISO timestamps and replaced inference with explicit supported formats so an ISO date cannot be flipped month-first/day-first.
+The AI initially described the mixed-date parser as a risk to ISO dates, but checking SF4101 in the report showed its delivery time was parsed correctly as 4 December 2026 at 18:30. That was not the actual issue; the `pd.NA` error I caught during testing is described in “One bug I hit and how I fixed it.”
 
 # One bug I hit and how I fixed it
 
